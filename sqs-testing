@@ -1,0 +1,1 @@
+aws sqs get-queue-attributes --queue-url https://sqs.ap-south-1.amazonaws.com/529088296593/aws-mu-sqs-cdp-uat-msil-events --attribute-names All --region ap-south-1
