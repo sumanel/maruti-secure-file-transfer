@@ -1,0 +1,7 @@
+nslookup cloud-api.in.kaleyra.io
+nslookup api.kaleyra.io
+nslookup graph.facebook.com
+
+nc -vz cloud-api.in.kaleyra.io 443
+nc -vz api.kaleyra.io 443
+nc -vz graph.facebook.com 443
