@@ -5,3 +5,10 @@ nslookup graph.facebook.com
 nc -vz cloud-api.in.kaleyra.io 443
 nc -vz api.kaleyra.io 443
 nc -vz graph.facebook.com 443
+
+
+curl -Iv --connect-timeout 10 https://cloud-api.in.kaleyra.io
+
+curl -Iv --connect-timeout 10 https://api.kaleyra.io
+
+curl -Iv --connect-timeout 10 https://graph.facebook.com/v24.0
