@@ -12,3 +12,8 @@ curl -Iv --connect-timeout 10 https://cloud-api.in.kaleyra.io
 curl -Iv --connect-timeout 10 https://api.kaleyra.io
 
 curl -Iv --connect-timeout 10 https://graph.facebook.com/v24.0
+
+
+curl -4 -Iv --connect-timeout 10 https://cloud-api.in.kaleyra.io/v1/HXIN1823202993IN
+curl -4 -Iv --connect-timeout 10 https://api.kaleyra.io/v1/HXIN1823202993IN
+curl -4 -Iv --connect-timeout 15 https://graph.facebook.com/v24.0
