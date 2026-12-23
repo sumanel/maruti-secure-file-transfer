@@ -20,6 +20,3 @@ curl -4 -Iv --connect-timeout 15 https://graph.facebook.com/v24.0 - meta templat
 
 
 
-curl --location 'https://cloud-api.in.kaleyra.io/v1/HXIN1823202993IN/wrapper/594666257068664/messages' --header 'Content-Type: application/json' --header 'api-key: A30888db2b93d84dcafdfb9888c882036' --data '{"recipient_type":"individual","to":"918094569715","messaging_product":"whatsapp","type":"text","text":{"body":"What'\''s your Name?"}}'
-
-curl --location 'https://graph.facebook.com/v24.0/594666257068664/messages' --header 'Content-Type: application/json' --header 'Authorization: Bearer EAAFsDgAJDccBO37VSHcr4VEqrjJUCzZBCwldbo4H0aTsaAXfEGqwHkgZBBnwfJQEBY2KOzZCDpOdET9hzZAmY5GFxOcMZAZBg7cbCZBa6u98ZCkfQIBT9yUSRH8Sk6mzkKQq3N6B1rLrdvQpINZA1sZC6H9Upm2xfba6nzvld1FTRawxQEZB4Tbn24ZAyijkSNVbhZCAX' --header 'Cookie: sb=mSM9aSvNpMEyhn8qHpsNJKIK' --data '{"recipient_type":"individual","to":"918094569715","messaging_product":"whatsapp","type":"text","text":{"body":"What'\''s your Name?"}}'
