@@ -3,3 +3,5 @@ curl --location 'https://archive.lqs.co.in/v1/chat360/leads/search' --header 'Au
 
 
 sudo find / -type f \( -name "*.crt" -o -name "*.pem" -o -name "*.key" \) 2>/dev/null | head -100
+
+scp -i "$env:USERPROFILE\Desktop\aws-mu-key-cdp-uat.pem" ".\wildcard_marutisuzuki_com.crt" ".\wildcard_marutisuzuki_com.key" ".\OV Intermediate.crt" ec2-user@10.217.4.13:/home/ec2-user/
