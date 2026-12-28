@@ -28,3 +28,15 @@ sudo openssl pkey -in /etc/nginx/ssl/wildcard_marutisuzuki_com.key -pubout | ope
 
 #local nginx 
 sudo grep -R -n "server_name dev-wg-new.marutisuzuki.com" /etc/nginx/
+
+
+#cretae certificate chain file
+sudo sh -c 'cat /etc/nginx/ssl/wildcard_marutisuzuki_com.crt "/etc/nginx/ssl/OV Intermediate.crt" > /etc/nginx/ssl/fullchain.crt'
+
+#set permissiin 
+sudo chmod 644 /etc/nginx/ssl/fullchain.crt
+
+#nginx backup
+sudo cp /etc/nginx/conf.d/whatsappgroup.conf /etc/nginx/conf.d/whatsappgroup.conf.backup
+
+sudo cat /etc/nginx/conf.d/whatsappgroup.conf
