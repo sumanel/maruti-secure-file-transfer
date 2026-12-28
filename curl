@@ -17,3 +17,14 @@ sudo cp /home/ec2-user/wildcard_marutisuzuki_com.crt /etc/nginx/ssl/
 sudo cp /home/ec2-user/wildcard_marutisuzuki_com.key /etc/nginx/ssl/
 sudo cp "/home/ec2-user/OV Intermediate.crt" /etc/nginx/ssl/
 sudo chmod 600 /etc/nginx/ssl/wildcard_marutisuzuki_com.key
+
+
+#check certificate detail
+sudo openssl x509 -in /etc/nginx/ssl/wildcard_marutisuzuki_com.crt -noout -subject -issuer -dates -ext subjectAltName
+
+#check private key match
+sudo openssl x509 -in /etc/nginx/ssl/wildcard_marutisuzuki_com.crt -pubkey -noout | openssl sha256
+sudo openssl pkey -in /etc/nginx/ssl/wildcard_marutisuzuki_com.key -pubout | openssl sha256
+
+#local nginx 
+sudo grep -R -n "server_name dev-wg-new.marutisuzuki.com" /etc/nginx/
