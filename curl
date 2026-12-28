@@ -5,3 +5,15 @@ curl --location 'https://archive.lqs.co.in/v1/chat360/leads/search' --header 'Au
 sudo find / -type f \( -name "*.crt" -o -name "*.pem" -o -name "*.key" \) 2>/dev/null | head -100
 
 scp -i "$env:USERPROFILE\Desktop\aws-mu-key-cdp-uat.pem" ".\wildcard_marutisuzuki_com.crt" ".\wildcard_marutisuzuki_com.key" ".\OV Intermediate.crt" ec2-user@10.217.4.13:/home/ec2-user/
+
+
+#ON VM 
+
+ls -lh /home/ec2-user/wildcard_marutisuzuki_com.crt /home/ec2-user/wildcard_marutisuzuki_com.key "/home/ec2-user/OV Intermediate.crt"
+sudo mkdir -p /etc/nginx/ssl
+sudo chmod 700 /etc/nginx/ssl
+
+sudo cp /home/ec2-user/wildcard_marutisuzuki_com.crt /etc/nginx/ssl/
+sudo cp /home/ec2-user/wildcard_marutisuzuki_com.key /etc/nginx/ssl/
+sudo cp "/home/ec2-user/OV Intermediate.crt" /etc/nginx/ssl/
+sudo chmod 600 /etc/nginx/ssl/wildcard_marutisuzuki_com.key
